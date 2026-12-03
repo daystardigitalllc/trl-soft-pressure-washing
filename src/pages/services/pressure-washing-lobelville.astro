@@ -1,0 +1,211 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import { business } from "../../data/business.js";
+
+const title = "About TRL | Firefighter-Owned Pressure Washing in Middle Tennessee";
+const description =
+  "Meet Mikey Hobbs, the local firefighter behind TRL Soft Pressure Wash. Learn why the Thin Red Line commitment to trust, discipline, and community drives every job.";
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "AboutPage",
+  "@id": `${business.siteUrl}/about-trl`,
+  url: `${business.siteUrl}/about-trl`,
+  name: title,
+  description,
+  mainEntity: {
+    "@type": "Person",
+    name: business.ownerName,
+    jobTitle: "Owner / Firefighter",
+    worksFor: { "@type": "Organization", name: business.name },
+  },
+};
+---
+<Layout title="Pressure Washing Lobelville TN | TRL Soft Washing" description="Firefighter owned pressure washing and soft washing for Lobelville, TN homes and businesses. Houses, roofs, decks, concrete and more. Get a free estimate." path="/about-trl" jsonLd={jsonLd}>
+<script type="application/ld+json" set:html={JSON.stringify({"@context":"https://schema.org","@type":"Service","name":"Pressure Washing Lobelville TN: House, Roof, Deck and Concrete","serviceType":"pressure washing","areaServed":{"@type":"City","name":"Lobelville"},"provider":{"@type":"LocalBusiness","name":"TRL Soft Washing-Pressure Washing","url":"https://trl-spw.com/","telephone":"(931) 213-0234"}})} />
+<script type="application/ld+json" set:html={JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is a reasonable price for pressure washing?","acceptedAnswer":{"@type":"Answer","text":"We do not post prices, because cost depends on the surfaces, the size of the property, how heavy the buildup is and access. The fastest way to get a real range is our free instant online estimate, which takes about 30 seconds, carries no obligation and does not require a sales call."}},{"@type":"Question","name":"How much should I charge to pressure wash a 2000 sq ft house?","acceptedAnswer":{"@type":"Answer","text":"Square footage is only part of it. Siding type, the number of stories, growth on the surface, and extras like the driveway, deck or roof all change the work. If you are pricing a job for yourself, use our free estimate to see how those factors play out."}},{"@type":"Question","name":"Do you use pressure washing or soft washing on a house?","acceptedAnswer":{"@type":"Answer","text":"It depends on the surface. Siding, roofs, soffits and gutters call for soft washing, which is gentler. Concrete driveways, walkways and pool decks suit pressure washing. We match the method to the material instead of treating every surface the same, which is how we protect your home."}},{"@type":"Question","name":"Can you wash a roof in Lobelville?","acceptedAnswer":{"@type":"Answer","text":"Yes. Roof cleaning is one of our services, and we washed a red metal roof on a detached garage in Lobelville. We use soft washing on roofs, and we can tell you whether your roof is a good fit after we look at it."}},{"@type":"Question","name":"Do you serve businesses as well as homes?","acceptedAnswer":{"@type":"Answer","text":"Yes. Our commercial work covers dumpster pads, storefronts, parking lots, awnings and HOA communities, along with scheduled commercial maintenance plans. Ask for a commercial quote, and tell us about the property and how often you want it cleaned so we can plan around it."}}]})} />
+
+  <section class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="reveal">
+        <h1 class="text-4xl font-black uppercase leading-tight sm:text-5xl">Pressure Washing Lobelville TN: House, Roof, Deck and Concrete</h1>
+        <p class="mt-6 text-neutral-600 text-lg leading-relaxed">
+          If you searched for pressure washing lobelville tn, you want to know who will show up, what they will do to your house, and whether it will be done right. TRL Soft Washing-Pressure Washing is firefighter owned and based in Hohenwald. The owner, Mikey Hobbs, is a local firefighter, and the Thin Red Line in our name stands for trust, discipline and community. This page explains how pressure washing and soft washing work, what is particular to homes in Lobelville, Beardstown and DePriest Bend, and how to get a free estimate before you decide anything.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-black text-white text-center py-24 px-6">
+    <p class="text-neutral-300 max-w-2xl mx-auto mb-8 text-lg">Call TRL or request a free quote for your Lobelville home or business.</p>
+    <div class="flex flex-wrap justify-center gap-4">
+      <a href={business.phoneHref} class="inline-flex items-center gap-2 px-8 py-3.5 font-bold tracking-wider uppercase transition border-2 rounded-sm border-white text-white hover:bg-white hover:text-black">Call {business.phoneDisplay}</a>
+      <a href="/estimate" class="inline-flex items-center gap-2 px-8 py-3.5 font-bold tracking-wider uppercase transition border-2 rounded-sm bg-red-600 border-red-600 text-white hover:bg-transparent">Get a Free Quote</a>
+    </div>
+  </section>
+
+  <section class="py-24 bg-white">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="reveal">
+        <h2 class="text-3xl font-black uppercase leading-tight sm:text-4xl">What pressure washing really means for a Lobelville homeowner</h2>
+        <p class="mt-6 text-neutral-600 text-lg leading-relaxed">People use pressure washing as a catch-all, but the work splits into two different methods. Pressure washing uses focused force to clean hard, durable surfaces such as concrete driveways, walkways, pool decks and dumpster pads. Soft washing uses a gentler approach for surfaces that force can damage, such as siding, roofs, soffits and gutters. Knowing which is which is most of the job.</p>
+        <p class="mt-4 text-neutral-600 text-lg leading-relaxed">A good provider matches the method to the surface instead of running one setup over everything. A concrete driveway with oil stains and algae needs different handling than a vinyl-sided house or a red metal garage roof. At TRL Soft Washing-Pressure Washing, our residential work focuses on safe soft washing, driveway cleaning and roof treatment to restore curb appeal.</p>
+        <p class="mt-4 text-neutral-600 text-lg leading-relaxed">If you have been searching for power washing services near me or a pressure washing service near me, ask each company how they decide between the two methods. The answer tells you a lot about how careful they will be with your home.</p>
+      </div>
+      <div class="reveal mt-10">
+        <img src="https://trl-spw.com/images/jobs/lobelville-wood-deck-steps-before-after.webp" alt="Weathered wood deck, steps and railings before and after cleaning at a home in Lobelville, TN" loading="lazy" class="w-full h-auto object-cover rounded-sm border border-black/10 shadow-sm" />
+      </div>
+    </div>
+  </section>
+
+  <section class="py-24 bg-neutral-50">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="reveal">
+        <h2 class="text-3xl font-black uppercase leading-tight sm:text-4xl">How a job goes with TRL, from first look to finished surfaces</h2>
+        <p class="mt-6 text-neutral-600 text-lg leading-relaxed">We start with a free estimate. You can use the instant online estimate on our site, which gives a price range in about 30 seconds, with no obligation and no sales calls required. It covers house washing, roof cleaning, concrete cleaning, and deck and fence washing. You can also ask for a free quote directly.</p>
+        <p class="mt-4 text-neutral-600 text-lg leading-relaxed">From there, the work follows the surfaces on your property. We look at what is growing or built up, what the material is, and which parts need soft washing and which need pressure washing. Then we clean in a way that fits each surface.</p>
+        <p class="mt-4 text-neutral-600 text-lg leading-relaxed">Mikey's approach comes from the fire service. Attention to detail and professionalism guide every job, from house washing to driveway cleaning. We treat every home with the same care and respect we would our own. We do not promise specific turnaround times, because the weather, the size of the property and the condition of the surfaces all change how long a job takes.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-24 bg-white">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="reveal">
+        <h2 class="text-3xl font-black uppercase leading-tight sm:text-4xl">Homes along State Route 13 and the Buffalo River in Lobelville</h2>
+        <p class="mt-6 text-neutral-600 text-lg leading-relaxed">Lobelville was established in 1854 as a trading post on the Buffalo River, and the city sits on about 3.9 square miles of land in Perry County. State Route 13 runs through it as a connector toward Interstate 40 and U.S. Route 412. That makes the city a working crossroads, and homes and businesses along the highway pick up road grime and traffic film on siding, windows and storefront surfaces.</p>
+        <p class="mt-4 text-neutral-600 text-lg leading-relaxed">With a river nearby, the area stays humid, and damp air is what feeds green algae, mildew and moss on shaded siding, north-facing roofs, walkways and wooden decks. We see this pattern across Middle Tennessee, and it is the main reason homeowners call us.</p>
+        <p class="mt-4 text-neutral-600 text-lg leading-relaxed">We also did a job here where we cleaned a weathered wood deck with steps and railings, and washed a red metal roof on a detached garage in Lobelville. Decks and outbuildings are often the first things to show wear, because they sit closest to trees and shade.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-24 bg-neutral-50">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="reveal">
+        <h2 class="text-3xl font-black uppercase leading-tight sm:text-4xl">Beardstown and DePriest Bend: where we work around Lobelville</h2>
+        <p class="mt-6 text-neutral-600 text-lg leading-relaxed">Beardstown is an unincorporated community located entirely within the city limits of Lobelville, so a Beardstown address is a Lobelville address as far as we are concerned. DePriest Bend, also called Depriest's Bend, is an unincorporated community in Perry County, a short way from the city.</p>
+        <p class="mt-4 text-neutral-600 text-lg leading-relaxed">We name these places because people in smaller communities often wonder whether a company from outside will bother to come out. We will. Perry County is part of the area we serve, and a home at the edge of town gets the same attention as one downtown.</p>
+        <p class="mt-4 text-neutral-600 text-lg leading-relaxed">Whether your place is near Salmon Branch, which runs through Hickman and Perry counties, or closer to the Duck River side of the county near Alexander Cave and Jaybird Cave, tell us where you are when you ask for an estimate. We will confirm the property fits our service area, and we will plan the visit around your location.</p>
+      </div>
+      <div class="reveal mt-10">
+        <img src="https://trl-spw.com/images/jobs/lobelville-red-metal-roof-garage-before-after.webp" alt="Red metal roof on a detached garage before and after washing in Lobelville, TN" loading="lazy" class="w-full h-auto object-cover rounded-sm border border-black/10 shadow-sm" />
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-black text-white text-center py-24 px-6">
+    <p class="text-neutral-300 max-w-2xl mx-auto mb-8 text-lg">Try the free instant estimate. It takes about 30 seconds and carries no obligation.</p>
+    <div class="flex flex-wrap justify-center gap-4">
+      <a href={business.phoneHref} class="inline-flex items-center gap-2 px-8 py-3.5 font-bold tracking-wider uppercase transition border-2 rounded-sm border-white text-white hover:bg-white hover:text-black">Call {business.phoneDisplay}</a>
+      <a href="/estimate" class="inline-flex items-center gap-2 px-8 py-3.5 font-bold tracking-wider uppercase transition border-2 rounded-sm bg-red-600 border-red-600 text-white hover:bg-transparent">Get a Free Quote</a>
+    </div>
+  </section>
+
+  <section class="py-24 bg-white">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="reveal">
+        <h2 class="text-3xl font-black uppercase leading-tight sm:text-4xl">Signs your Lobelville house, roof or driveway needs washing</h2>
+        <p class="mt-6 text-neutral-600 text-lg leading-relaxed">Some signs are easy to see. Green or black streaks on a roof, dark patches on siding, a slick film on a walkway, and gray or blotchy concrete all mean organic growth or buildup is sitting on the surface. Oil stains on a driveway are another clear one.</p>
+        <p class="mt-4 text-neutral-600 text-lg leading-relaxed">Other signs are easier to miss. Gutters that overflow because of buildup, soffits that look dingy compared with the rest of the house, a deck that feels slippery after rain, and a fence that has turned dark all point to a surface that needs attention. One of our customers said a porch they believed was gray turned out to be brown once it was cleaned. Dirt hides true color.</p>
+        <p class="mt-4 text-neutral-600 text-lg leading-relaxed">If you are planning to sell, repaint, seal concrete or restore a deck or fence, washing comes first. Paint and sealer hold better on a clean surface, and washing shows you what condition the surface is really in.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-24 bg-neutral-50">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="reveal">
+        <h2 class="text-3xl font-black uppercase leading-tight sm:text-4xl">Roof washing in Lobelville and why it differs from pressure washing</h2>
+        <p class="mt-6 text-neutral-600 text-lg leading-relaxed">Roof cleaning is one of the services people ask about most, and it is a good example of why soft washing exists. Many people searching for roof washing near me do not realize that force is the wrong tool for most roofing. Dark streaks and growth on shingles and metal call for a gentle, careful process that treats the growth without tearing at the surface.</p>
+        <p class="mt-4 text-neutral-600 text-lg leading-relaxed">On a metal roof, like the red metal roof on a detached garage we washed in Lobelville, the goal is to remove the grime and growth that dulls the finish while taking care around edges, fasteners and seams.</p>
+        <p class="mt-4 text-neutral-600 text-lg leading-relaxed">We also do roof cleaning for homeowners in places like Franklin and Murfreesboro. If you have roof washing franklin tn or roof washing murfreesboro tn in mind, our roof work is the same careful soft washing, and we can tell you whether your roof is a good candidate after we look at it.</p>
+      </div>
+      <div class="reveal mt-10">
+        <img src="https://trl-spw.com/images/about/mikehobbs.jpg" alt="Mikey Hobbs, firefighter and owner of TRL Soft Pressure Wash" loading="lazy" class="w-full h-auto object-cover object-top rounded-sm border border-black/10 shadow-sm" />
+      </div>
+    </div>
+  </section>
+
+  <section class="py-24 bg-white">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="reveal">
+        <h2 class="text-3xl font-black uppercase leading-tight sm:text-4xl">Decks, fences, concrete and gutters in Lobelville</h2>
+        <p class="mt-6 text-neutral-600 text-lg leading-relaxed">Wood decks and fences take a beating from weather and shade. We clean decks and fences, and we also restore them when the wood has worn. The Lobelville deck we cleaned had steps and railings, and those details are where grime hides, so they get the same care as the flat boards.</p>
+        <p class="mt-4 text-neutral-600 text-lg leading-relaxed">Concrete work covers cleaning and sealing for driveways, walkways and pool decks, including removing algae, oil stains and buildup. Sealing after cleaning helps protect the surface going forward, and we can talk through whether it makes sense for your slab.</p>
+        <p class="mt-4 text-neutral-600 text-lg leading-relaxed">Gutters get cleaned as part of the exterior, and that matters in a place with big trees. We also washed the vinyl siding, soffit and gutter exterior of a home in Linden, which is the kind of whole-exterior job many homeowners in Perry County and nearby want done in one visit.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-24 bg-neutral-50">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="reveal">
+        <h2 class="text-3xl font-black uppercase leading-tight sm:text-4xl">What affects the cost and timing of pressure washing in Lobelville</h2>
+        <p class="mt-6 text-neutral-600 text-lg leading-relaxed">People often ask what a reasonable price for pressure washing is, or how much to charge to pressure wash a 2000 square foot house. We do not post dollar amounts here, because the honest answer is that square footage alone does not set the cost. Siding material, the number of stories, how heavy the growth is, how much surface needs cleaning, and access to the property all matter.</p>
+        <p class="mt-4 text-neutral-600 text-lg leading-relaxed">A house with a driveway, walkway, deck and detached garage is a bigger job than the house alone. Adding roof cleaning, gutter cleaning or concrete sealing changes the scope too. Weather affects timing, and we do not promise specific turnaround times.</p>
+        <p class="mt-4 text-neutral-600 text-lg leading-relaxed">The simplest way to get a real number is our free instant online estimate, which gives a price range in about 30 seconds with no obligation. You can also request a free quote and we will confirm the details from there.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-24 bg-white">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="reveal">
+        <h2 class="text-3xl font-black uppercase leading-tight sm:text-4xl">Commercial and HOA cleaning for Lobelville businesses</h2>
+        <p class="mt-6 text-neutral-600 text-lg leading-relaxed">Lobelville has businesses that face the road, and storefronts collect gum, dirt, algae and grime fast. We clean storefronts, sidewalks and entrances, parking lots, awnings and dumpster pads, and we set up scheduled commercial maintenance plans so the property stays presentable without you having to chase it.</p>
+        <p class="mt-4 text-neutral-600 text-lg leading-relaxed">Dumpster areas collect grease, food waste, bacteria and odors, and cleaning them restores sanitation around the property. Parking lots build up oil stains, tire marks and debris. Fabric and vinyl awnings gather mold and pollution stains.</p>
+        <p class="mt-4 text-neutral-600 text-lg leading-relaxed">We also work with HOA boards and property managers on sidewalks, pool decks, entryways and community spaces. If you manage a property in or near Lobelville and want a plan instead of one-off calls, ask about maintenance plans when you request a quote.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-24 bg-neutral-50">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="reveal">
+        <h2 class="text-3xl font-black uppercase leading-tight sm:text-4xl">Why Lobelville customers call a firefighter owned company</h2>
+        <p class="mt-6 text-neutral-600 text-lg leading-relaxed"> We are not going to name anyone or quote anyone, but those themes are what we try to earn every time.</p>
+        <p class="mt-4 text-neutral-600 text-lg leading-relaxed">We are licensed and insured, and we are based in Hohenwald, serving Lewis County and Middle Tennessee communities out to Smyrna. Mikey is a local firefighter, and the Thin Red Line commitment to trust, discipline and community is how we run the business.</p>
+        <p class="mt-4 text-neutral-600 text-lg leading-relaxed">When you compare providers, ask how they choose between pressure and soft washing, ask what they will clean and what they will leave alone, and ask for a free estimate before you commit. A company that welcomes those questions is usually a good sign.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-24 bg-white">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="grid gap-8 sm:grid-cols-2">
+        <div class="border-l-2 border-red-600 pl-5 reveal">
+          <h3 class="font-extrabold uppercase text-lg mb-2">What is a reasonable price for pressure washing?</h3>
+          <p class="text-neutral-500">We do not post prices, because cost depends on the surfaces, the size of the property, how heavy the buildup is and access. The fastest way to get a real range is our free instant online estimate, which takes about 30 seconds, carries no obligation and does not require a sales call.</p>
+        </div>
+        <div class="border-l-2 border-red-600 pl-5 reveal">
+          <h3 class="font-extrabold uppercase text-lg mb-2">How much should I charge to pressure wash a 2000 sq ft house?</h3>
+          <p class="text-neutral-500">Square footage is only part of it. Siding type, the number of stories, growth on the surface, and extras like the driveway, deck or roof all change the work. If you are pricing a job for yourself, use our free estimate to see how those factors play out.</p>
+        </div>
+        <div class="border-l-2 border-red-600 pl-5 reveal">
+          <h3 class="font-extrabold uppercase text-lg mb-2">Do you use pressure washing or soft washing on a house?</h3>
+          <p class="text-neutral-500">It depends on the surface. Siding, roofs, soffits and gutters call for soft washing, which is gentler. Concrete driveways, walkways and pool decks suit pressure washing. We match the method to the material instead of treating every surface the same, which is how we protect your home.</p>
+        </div>
+        <div class="border-l-2 border-red-600 pl-5 reveal">
+          <h3 class="font-extrabold uppercase text-lg mb-2">Can you wash a roof in Lobelville?</h3>
+          <p class="text-neutral-500">Yes. Roof cleaning is one of our services, and we washed a red metal roof on a detached garage in Lobelville. We use soft washing on roofs, and we can tell you whether your roof is a good fit after we look at it.</p>
+        </div>
+        <div class="border-l-2 border-red-600 pl-5 reveal">
+          <h3 class="font-extrabold uppercase text-lg mb-2">Do you serve businesses as well as homes?</h3>
+          <p class="text-neutral-500">Yes. Our commercial work covers dumpster pads, storefronts, parking lots, awnings and HOA communities, along with scheduled commercial maintenance plans. Ask for a commercial quote, and tell us about the property and how often you want it cleaned so we can plan around it.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-black text-white text-center py-24 px-6">
+    <p class="text-neutral-300 max-w-2xl mx-auto mb-8 text-lg">Talk to a local firefighter owned crew about your deck, roof, siding or driveway.</p>
+    <div class="flex flex-wrap justify-center gap-4">
+      <a href={business.phoneHref} class="inline-flex items-center gap-2 px-8 py-3.5 font-bold tracking-wider uppercase transition border-2 rounded-sm border-white text-white hover:bg-white hover:text-black">Call {business.phoneDisplay}</a>
+      <a href="/estimate" class="inline-flex items-center gap-2 px-8 py-3.5 font-bold tracking-wider uppercase transition border-2 rounded-sm bg-red-600 border-red-600 text-white hover:bg-transparent">Get a Free Quote</a>
+    </div>
+    <p class="mt-8">
+      <a href="/about-trl/" class="text-neutral-300 underline hover:text-white">Read more about our related service</a>
+    </p>
+  </section>
+</Layout>
