@@ -1,0 +1,221 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import { business } from "../../data/business.js";
+
+const title = "About TRL | Firefighter-Owned Pressure Washing in Middle Tennessee";
+const description =
+  "Meet Mikey Hobbs, the local firefighter behind TRL Soft Pressure Wash. Learn why the Thin Red Line commitment to trust, discipline, and community drives every job.";
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "AboutPage",
+  "@id": `${business.siteUrl}/about-trl`,
+  url: `${business.siteUrl}/about-trl`,
+  name: title,
+  description,
+  mainEntity: {
+    "@type": "Person",
+    name: business.ownerName,
+    jobTitle: "Owner / Firefighter",
+    worksFor: { "@type": "Organization", name: business.name },
+  },
+};
+---
+<Layout title="Pressure Washing Linden TN | TRL Soft Washing" description="Firefighter owned pressure washing and soft washing for homes and businesses in Linden, TN and Perry County. Request a free estimate from TRL." path="/about-trl" jsonLd={jsonLd}>
+<section class="py-20 bg-white">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="max-w-3xl reveal">
+      <h1 class="text-4xl font-black uppercase leading-tight sm:text-5xl">Pressure Washing Linden TN: Soft Washing and Concrete Cleaning</h1>
+      <p class="mt-6 text-neutral-600 text-lg leading-relaxed">
+        If you are looking for pressure washing in Linden, TN, TRL Soft Washing-Pressure Washing is a firefighter owned business based in Hohenwald. The owner, Mikey Hobbs, is a local firefighter, and the work runs on the Thin Red Line commitment to trust, discipline and community. We wash houses, roofs, driveways, decks, fences and gutters, and we also handle commercial properties. This page explains what the work involves, what is particular to Perry County homes, and how to get a free estimate before you decide anything.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="bg-black text-white text-center py-24 px-6">
+  <p class="text-neutral-300 max-w-2xl mx-auto mb-8 text-lg">Call TRL or request a free quote for your Perry County home or business.</p>
+  <div class="flex flex-wrap justify-center gap-4">
+    <a href="/estimate" class="inline-flex items-center gap-2 px-8 py-3.5 font-bold tracking-wider uppercase transition border-2 rounded-sm bg-red-600 border-red-600 text-white hover:bg-transparent">Get a Free Quote</a>
+    <a href={business.phoneHref} class="inline-flex items-center gap-2 px-8 py-3.5 font-bold tracking-wider uppercase transition border-2 rounded-sm border-white text-white hover:bg-white hover:text-black">Call {business.phoneDisplay}</a>
+  </div>
+</section>
+
+<section class="py-24 bg-white">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="max-w-3xl reveal">
+      <h2 class="text-3xl font-black uppercase leading-tight sm:text-4xl">What Pressure Washing Means for a Linden Homeowner</h2>
+      <p class="mt-6 text-neutral-600 text-lg leading-relaxed">People use pressure washing, power washing and soft washing as if they mean the same thing, but they do not. Pressure washing is what you reach for on hard surfaces like concrete driveways, walkways and pool decks, where algae, oil stains and buildup need to come off. Soft washing is the gentler approach we use on house exteriors and roofs, where the goal is to clean the surface without damaging it.</p>
+      <p class="mt-4 text-neutral-600 text-lg leading-relaxed">The common question is whether you can use a pressure washer on your siding. Many homeowners try, and it is easy to get wrong. Siding, soffit and roof surfaces call for a careful, gentle method, which is why our residential work focuses on safe soft washing and roof treatment to restore curb appeal.</p>
+      <p class="mt-4 text-neutral-600 text-lg leading-relaxed">The right method depends on the surface in front of us. That is the first thing we sort out on any property, whether it is a vinyl sided house, a wood deck or a stretch of concrete.</p>
+    </div>
+  </div>
+</section>
+
+<section class="pb-24 bg-white">
+  <div class="max-w-6xl mx-auto px-6 reveal">
+    <img src="https://trl-spw.com/images/jobs/linden-vinyl-siding-gutter-wash-before-after.webp" alt="Vinyl siding, soffit and gutter on a home before and after washing in Linden, TN" loading="lazy" class="w-full h-[520px] object-cover object-top border border-black/10 shadow-sm rounded-sm" />
+  </div>
+</section>
+
+<section class="py-24 bg-neutral-50">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="max-w-3xl reveal">
+      <h2 class="text-3xl font-black uppercase leading-tight sm:text-4xl">A Recent TRL Job on a Home in Linden</h2>
+      <p class="mt-6 text-neutral-600 text-lg leading-relaxed">We have already worked in the city. We washed the exterior of a home in Linden, including the vinyl siding, soffit and gutter areas. Vinyl siding is one of the most common exteriors on homes in this part of Tennessee, and it shows green growth and dirt quickly on the shaded sides of a house.</p>
+      <p class="mt-4 text-neutral-600 text-lg leading-relaxed">That job is a good picture of what most calls look like. A homeowner notices the siding looks dingy, the soffit has darkened, and the gutter fronts are streaked. Instead of scrubbing it by hand or risking a harsh wash on the wrong surface, they call someone who treats the whole exterior as one job.</p>
+      <p class="mt-4 text-neutral-600 text-lg leading-relaxed"> On that job we cleaned the siding, soffit and gutter exterior. If you want to see how a similar job would go on your property, the free estimate is the easiest place to start.</p>
+    </div>
+  </div>
+</section>
+
+<section class="py-24 bg-white">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="max-w-3xl reveal">
+      <h2 class="text-3xl font-black uppercase leading-tight sm:text-4xl">Pressure Washing in a Small County Seat Like Linden</h2>
+      <p class="mt-6 text-neutral-600 text-lg leading-relaxed">Linden is the county seat of Perry County, with a 2020 census population of 997 and an area of about one square mile. The town was incorporated in 1850, and the central part of town was largely destroyed by a fire on September 1, 1930. That history means the city holds a mix of property types, from older buildings downtown to homes in the surrounding neighborhoods.</p>
+      <p class="mt-4 text-neutral-600 text-lg leading-relaxed">A small town has its own rhythm for exterior cleaning. Homes sit close to trees, and the Census Bureau counts the town as entirely land, with no water area inside its limits. Shade, leaf fall and humid summers all feed the algae and mildew that dull siding, concrete and roofs.</p>
+      <p class="mt-4 text-neutral-600 text-lg leading-relaxed">Because the city is compact, a single visit can often cover a lot of ground. We look at the property, talk through what you want cleaned, and decide whether the job is a soft wash, a pressure wash, or a mix of both.</p>
+    </div>
+  </div>
+</section>
+
+<section class="py-24 bg-neutral-50">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="max-w-3xl reveal">
+      <h2 class="text-3xl font-black uppercase leading-tight sm:text-4xl">Homes Near the Perry County Courthouse and Downtown</h2>
+      <p class="mt-6 text-neutral-600 text-lg leading-relaxed">The Perry County Courthouse is a historic building in the heart of the city, and the blocks around it hold a mix of homes and small businesses. Storefront owners near the square know how fast a sidewalk or entrance collects dirt, gum and grime. Our commercial work covers storefronts, awnings, parking lots and dumpster pads for exactly that reason.</p>
+      <p class="mt-4 text-neutral-600 text-lg leading-relaxed">For homes close to downtown, the work is usually the same set of tasks: soft washing the siding, cleaning the driveway and front walkway, and clearing the gutters. A clean front porch and walkway make an immediate difference on a street where neighbors see each other every day.</p>
+      <p class="mt-4 text-neutral-600 text-lg leading-relaxed">If you manage a small building near the courthouse, ask about scheduled commercial maintenance plans. Regular cleaning keeps buildup from getting ahead of you, and it spares you from a bigger cleanup later.</p>
+    </div>
+  </div>
+</section>
+
+<section class="py-24 bg-white">
+  <div class="max-w-6xl mx-auto px-6 reveal">
+    <img src="https://trl-spw.com/images/about/mikehobbs.jpg" alt="Mikey Hobbs, firefighter and owner of TRL Soft Pressure Wash" loading="lazy" class="w-full h-[520px] object-cover object-top border border-black/10 shadow-sm rounded-sm" />
+  </div>
+</section>
+
+<section class="bg-black text-white text-center py-24 px-6">
+  <p class="text-neutral-300 max-w-2xl mx-auto mb-8 text-lg">Get your free instant estimate online in about 30 seconds, with no sales calls.</p>
+  <div class="flex flex-wrap justify-center gap-4">
+    <a href="/estimate" class="inline-flex items-center gap-2 px-8 py-3.5 font-bold tracking-wider uppercase transition border-2 rounded-sm bg-red-600 border-red-600 text-white hover:bg-transparent">Get a Free Quote</a>
+    <a href={business.phoneHref} class="inline-flex items-center gap-2 px-8 py-3.5 font-bold tracking-wider uppercase transition border-2 rounded-sm border-white text-white hover:bg-white hover:text-black">Call {business.phoneDisplay}</a>
+  </div>
+</section>
+
+<section class="py-24 bg-white">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="max-w-3xl reveal">
+      <h2 class="text-3xl font-black uppercase leading-tight sm:text-4xl">Bethel, Chestnut Grove and the Rural Properties Around Linden</h2>
+      <p class="mt-6 text-neutral-600 text-lg leading-relaxed">Not everyone we serve lives inside the city limits. Bethel is an unincorporated community in Perry County, three miles south of Linden, and Chestnut Grove is another unincorporated Perry County community. Homes out in those areas often sit on larger lots with long gravel or concrete drives, detached garages, and plenty of tree cover.</p>
+      <p class="mt-4 text-neutral-600 text-lg leading-relaxed">That kind of property brings its own cleaning needs. A long concrete driveway collects algae and oil stains. A detached garage with a metal roof can show dirt and growth that is hard to reach. A wood deck out back weathers in the sun and rain.</p>
+      <p class="mt-4 text-neutral-600 text-lg leading-relaxed">We have done this kind of work nearby. In Lobelville, we cleaned a weathered wood deck with steps and railings, and we washed a red metal roof on a detached garage. If your place near Bethel or Chestnut Grove has a similar mix of deck, roof and outbuildings, we can look at all of it in one estimate.</p>
+    </div>
+  </div>
+</section>
+
+<section class="py-24 bg-neutral-50">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="max-w-3xl reveal">
+      <h2 class="text-3xl font-black uppercase leading-tight sm:text-4xl">Buffalo Ridge, Craig Family Farm and Hufstedler Gravehouse Country</h2>
+      <p class="mt-6 text-neutral-600 text-lg leading-relaxed">Perry County covers a lot of ground. Buffalo Ridge runs through western middle Tennessee, mostly across Humphreys, Perry and Wayne Counties. The Craig Family Farm, a historic African American farm, sits near the city, and the Hufstedler Gravehouse, also called Pinckney's Tomb, is a grave shelter near Linden that is considered the largest grave house in Tennessee.</p>
+      <p class="mt-4 text-neutral-600 text-lg leading-relaxed">We mention these places because they mark the kind of country our customers live in. Homes and farm properties out toward the ridge and the older rural roads deal with more leaf litter, more shade and more weather exposure than a lot in town. That affects how quickly roofs, siding and decks pick up growth.</p>
+      <p class="mt-4 text-neutral-600 text-lg leading-relaxed">If you live out in that area, tell us where you are when you ask for an estimate. We serve Linden and the surrounding Perry County communities, and we look at each property as it actually is, not as a template.</p>
+    </div>
+  </div>
+</section>
+
+<section class="py-24 bg-white">
+  <div class="max-w-6xl mx-auto px-6 reveal">
+    <img src="https://trl-spw.com/images/house/h3-b.jpg" alt="House before cleaning" loading="lazy" class="w-full h-[520px] object-cover object-top border border-black/10 shadow-sm rounded-sm" />
+  </div>
+</section>
+
+<section class="py-24 bg-white">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="max-w-3xl reveal">
+      <h2 class="text-3xl font-black uppercase leading-tight sm:text-4xl">Signs Your Linden Home or Business Needs a Wash</h2>
+      <p class="mt-6 text-neutral-600 text-lg leading-relaxed">Some signs are easy to spot. Green or black streaks on siding, dark patches on a roof, slick algae on a concrete walkway, and gray, weathered wood on a deck all point to buildup that is not going away on its own. A porch that looked gray for years may turn out to be a different color once it is cleaned. One customer told us just that, that a porch they thought was gray was actually brown.</p>
+      <p class="mt-4 text-neutral-600 text-lg leading-relaxed">Other signs are less obvious. Gutters that overflow, soffit that has gone dark, and driveway oil stains that keep spreading are all worth a look. On a commercial property, a dumpster pad with a smell, a stained storefront entrance or a parking lot with tire marks and debris is telling you it is time.</p>
+      <p class="mt-4 text-neutral-600 text-lg leading-relaxed">If you see any of this, a free estimate costs nothing and carries no obligation. It is a simple way to find out what needs attention and what can wait.</p>
+    </div>
+  </div>
+</section>
+
+<section class="py-24 bg-neutral-50">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="max-w-3xl reveal">
+      <h2 class="text-3xl font-black uppercase leading-tight sm:text-4xl">What Affects the Cost and Timeline of a Linden Job</h2>
+      <p class="mt-6 text-neutral-600 text-lg leading-relaxed">The most common question we hear is the average cost of pressure washing. There is no honest single number, because the price depends on the property. We do not post dollar amounts here, and we would rather give you an estimate based on your actual house or building.</p>
+      <p class="mt-4 text-neutral-600 text-lg leading-relaxed">Here is what moves the price. The size of the surface matters, whether it is a one story home, a two story home or a large driveway. The material matters, since vinyl, brick, wood, metal roofing and concrete each need a different approach. The condition matters too, because heavy algae, oil stains and long term buildup take more work than a light cleaning. Add-ons like concrete sealing, gutter cleaning or deck restoration change the scope.</p>
+      <p class="mt-4 text-neutral-600 text-lg leading-relaxed">Timelines follow the same logic. We do not promise a specific turnaround, because it depends on the size of the job and the schedule. What we can do is give you a free estimate and talk through the work so you know what to expect.</p>
+    </div>
+  </div>
+</section>
+
+<section class="py-24 bg-white">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="max-w-3xl reveal">
+      <h2 class="text-3xl font-black uppercase leading-tight sm:text-4xl">Why Linden Homeowners Call TRL for Pressure Washing</h2>
+      <p class="mt-6 text-neutral-600 text-lg leading-relaxed">Mikey Hobbs is a local firefighter, and the business is firefighter owned. TRL stands for Thin Red Line, the commitment firefighters make to protect their communities, and it shapes how we treat every home. As a firefighter, trust is everything, so we treat every property with the same care we would give our own. The business is licensed and insured.</p>
+      <p class="mt-4 text-neutral-600 text-lg leading-relaxed">Customers tend to mention the same themes. They say the work was meticulous and timely, that they could see the difference from soft washing right away, that questions get answered promptly, and that the job made a visible change to the house.</p>
+      <p class="mt-4 text-neutral-600 text-lg leading-relaxed">When you are choosing someone to work on your home, ask how they handle siding and roofs, what the estimate covers, and whether you will be pressured into anything. Our estimate is free, and the online version gives you a price range in 30 seconds with no sales calls required.</p>
+    </div>
+  </div>
+</section>
+
+<section class="py-24 bg-neutral-50">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="max-w-3xl reveal">
+      <h2 class="text-3xl font-black uppercase leading-tight sm:text-4xl">Service Area: Linden and Nearby Middle Tennessee Towns</h2>
+      <p class="mt-6 text-neutral-600 text-lg leading-relaxed">We are based in Hohenwald and serve Lewis County and Middle Tennessee communities out to Smyrna. In and around Perry County, that includes Linden. Beyond that, we work in Hohenwald, Centerville, Summertown, Columbia, Dickson, Spring Hill, Thompson's Station and Franklin, along with Nolensville, Murfreesboro and Smyrna.</p>
+      <p class="mt-4 text-neutral-600 text-lg leading-relaxed">If you searched for power washing services near me, a pressure washing service near me, or roof washing near me, the answer is that we cover a wide stretch of Middle Tennessee. Homeowners ask us about roof washing in Franklin and Murfreesboro, pressure washing in Spring Hill, and house washing in Centerville, and we serve those areas too.</p>
+      <p class="mt-4 text-neutral-600 text-lg leading-relaxed">Our online estimate covers house washing, roof cleaning, concrete cleaning, and deck and fence washing. Our commercial work covers dumpster pads, HOA communities, storefronts, parking lots, awnings and scheduled maintenance plans. Whatever the property, start with the free estimate and we will go from there.</p>
+    </div>
+  </div>
+</section>
+
+<section class="py-24 bg-white">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="grid gap-8 sm:grid-cols-2">
+      <div class="border-l-2 border-red-600 pl-5 reveal">
+        <h3 class="font-extrabold uppercase text-lg mb-2">What is the average cost of pressure washing?</h3>
+        <p class="text-neutral-500">There is no single average, because the price depends on the size, the material and how much buildup is on the surface. We do not post dollar amounts. The free online estimate gives you a price range in 30 seconds, with no obligation and no sales calls required.</p>
+      </div>
+      <div class="border-l-2 border-red-600 pl-5 reveal">
+        <h3 class="font-extrabold uppercase text-lg mb-2">Can I use a pressure washer to clean my siding?</h3>
+        <p class="text-neutral-500">You can, but it is easy to do damage if you use the wrong method. Siding, soffit and roofs call for a gentle approach. That is why our residential work focuses on safe soft washing. We look at the surface first and then decide how to clean it.</p>
+      </div>
+      <div class="border-l-2 border-red-600 pl-5 reveal">
+        <h3 class="font-extrabold uppercase text-lg mb-2">What can TRL clean around a Linden home?</h3>
+        <p class="text-neutral-500">We wash house exteriors, roofs, gutters, driveways, walkways, pool decks, decks and fences. Concrete work covers cleaning and sealing, including removing algae, oil stains and buildup. The online estimate covers house washing, roof cleaning, concrete cleaning, and deck and fence washing.</p>
+      </div>
+      <div class="border-l-2 border-red-600 pl-5 reveal">
+        <h3 class="font-extrabold uppercase text-lg mb-2">Do you handle commercial pressure washing near Linden?</h3>
+        <p class="text-neutral-500">Yes. Our commercial work includes dumpster pads, HOA communities, storefronts, parking lots and awnings, along with scheduled commercial maintenance plans. If you manage a business property, request a commercial quote and tell us what needs attention.</p>
+      </div>
+      <div class="border-l-2 border-red-600 pl-5 reveal">
+        <h3 class="font-extrabold uppercase text-lg mb-2">Is the estimate really free?</h3>
+        <p class="text-neutral-500">Yes. Free estimates and free quotes are stated on our website. The instant online estimate gives you a price range in 30 seconds, with no obligation and no sales calls required. It covers house washing, roof cleaning, concrete cleaning, and deck and fence washing.</p>
+      </div>
+    </div>
+    <p class="mt-12 reveal">
+      <a href="/about-trl/" class="inline-flex items-center gap-2 font-bold tracking-wider uppercase text-red-600 hover:underline">Read more about our related service</a>
+    </p>
+  </div>
+</section>
+
+<section class="bg-black text-white text-center py-24 px-6">
+  <p class="text-neutral-300 max-w-2xl mx-auto mb-8 text-lg">Talk to a local firefighter owned crew about your siding, roof, driveway or deck.</p>
+  <div class="flex flex-wrap justify-center gap-4">
+    <a href="/estimate" class="inline-flex items-center gap-2 px-8 py-3.5 font-bold tracking-wider uppercase transition border-2 rounded-sm bg-red-600 border-red-600 text-white hover:bg-transparent">Get a Free Quote</a>
+    <a href={business.phoneHref} class="inline-flex items-center gap-2 px-8 py-3.5 font-bold tracking-wider uppercase transition border-2 rounded-sm border-white text-white hover:bg-white hover:text-black">Call {business.phoneDisplay}</a>
+  </div>
+</section>
+
+<script type="application/ld+json" set:html={JSON.stringify({"@context":"https://schema.org","@type":"Service","name":"Pressure Washing Linden TN: Soft Washing and Concrete Cleaning","serviceType":"pressure washing","areaServed":{"@type":"City","name":"Linden"},"provider":{"@type":"LocalBusiness","name":"TRL Soft Washing-Pressure Washing","url":"https://trl-spw.com/","telephone":"(931) 213-0234"}})} />
+
+<script type="application/ld+json" set:html={JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the average cost of pressure washing?","acceptedAnswer":{"@type":"Answer","text":"There is no single average, because the price depends on the size, the material and how much buildup is on the surface. We do not post dollar amounts. The free online estimate gives you a price range in 30 seconds, with no obligation and no sales calls required."}},{"@type":"Question","name":"Can I use a pressure washer to clean my siding?","acceptedAnswer":{"@type":"Answer","text":"You can, but it is easy to do damage if you use the wrong method. Siding, soffit and roofs call for a gentle approach. That is why our residential work focuses on safe soft washing. We look at the surface first and then decide how to clean it."}},{"@type":"Question","name":"What can TRL clean around a Linden home?","acceptedAnswer":{"@type":"Answer","text":"We wash house exteriors, roofs, gutters, driveways, walkways, pool decks, decks and fences. Concrete work covers cleaning and sealing, including removing algae, oil stains and buildup. The online estimate covers house washing, roof cleaning, concrete cleaning, and deck and fence washing."}},{"@type":"Question","name":"Do you handle commercial pressure washing near Linden?","acceptedAnswer":{"@type":"Answer","text":"Yes. Our commercial work includes dumpster pads, HOA communities, storefronts, parking lots and awnings, along with scheduled commercial maintenance plans. If you manage a business property, request a commercial quote and tell us what needs attention."}},{"@type":"Question","name":"Is the estimate really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Free estimates and free quotes are stated on our website. The instant online estimate gives you a price range in 30 seconds, with no obligation and no sales calls required. It covers house washing, roof cleaning, concrete cleaning, and deck and fence washing."}}]})} />
+</Layout>
