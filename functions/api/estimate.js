@@ -10,6 +10,7 @@
 
 import { sendLeadToCrm } from "../_shared/crm.js";
 import { reportLead, pageOf } from "../_shared/dslead.js";
+import { sendForm } from "../_shared/dsform.js";
 
 const TO_EMAIL = "trlsoftpressurewashing@gmail.com";
 const FROM_EMAIL = "TRL Website <quotes@trl-spw.com>";
@@ -98,7 +99,10 @@ export async function onRequestPost(context) {
     source: "Instant Estimate",
   });
 
-  if (env.RESEND_API_KEY) {
+  // DayStar form handler first (saved, then sent with Amazon SES, and counted as a lead there). Resend below is the backup if it cannot take it.
+  const ds = await sendForm(env, request, "trl", "Instant estimate", { name, email, phone, service: rate.label, square_feet: String(sqft), quoted_range: belowMinimum ? "below the minimum" : "$" + low + " to $" + high, notes });
+
+  if (!ds.delivered && env.RESEND_API_KEY) {
     const rangeLine = belowMinimum
       ? `<p><strong>Quoted range shown to customer:</strong> below our $${MIN_QUOTE} minimum, prompted to contact us</p>`
       : `<p><strong>Quoted range shown to customer:</strong> $${low} – $${high}</p>`;
@@ -136,7 +140,7 @@ export async function onRequestPost(context) {
   }
 
   // DayStar dashboard: confirm the lead was received (no-op until DS_LEAD_SECRET is set; never affects the visitor).
-  context.waitUntil(reportLead(env, 4725, "Instant estimate", pageOf(request), { name, phone, email }));
+  if (!ds.delivered) context.waitUntil(reportLead(env, 4725, "Instant estimate", pageOf(request), { name, phone, email }));
 
   if (belowMinimum) {
     return Response.json({ ok: true, belowMinimum: true, minimum: MIN_QUOTE });

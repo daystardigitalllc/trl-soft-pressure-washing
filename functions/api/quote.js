@@ -9,6 +9,7 @@
 
 import { sendLeadToCrm } from "../_shared/crm.js";
 import { reportLead, pageOf } from "../_shared/dslead.js";
+import { sendForm } from "../_shared/dsform.js";
 
 const TO_EMAIL = "trlsoftpressurewashing@gmail.com";
 const FROM_EMAIL = "TRL Website <quotes@trl-spw.com>";
@@ -21,6 +22,9 @@ function escapeHtml(str) {
     .replace(/"/g, "&quot;")
     .replace(/'/g, "&#39;");
 }
+
+// Lets a deploy be confirmed without sending anything.
+export const onRequestGet = () => Response.json({ sender: "daystar" });
 
 export async function onRequestPost(context) {
   const { request, env } = context;
@@ -63,6 +67,10 @@ export async function onRequestPost(context) {
     message: [city && `City: ${city}`, message].filter(Boolean).join("\n"),
     source: "Website Contact Form",
   });
+
+  // DayStar form handler first (saved, then sent with Amazon SES, and counted as a lead there). Resend below is the backup if it cannot take it.
+  const ds = await sendForm(env, request, "trl", "Quote form", { name, email, phone, city, service, message });
+  if (ds.delivered) return Response.json({ ok: true, via: "daystar" });
 
   if (!env.RESEND_API_KEY) {
     return Response.json({ error: "Email service is not configured." }, { status: 500 });
