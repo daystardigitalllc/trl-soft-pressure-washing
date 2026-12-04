@@ -24,7 +24,7 @@ function escapeHtml(str) {
 }
 
 // Lets a deploy be confirmed without sending anything.
-export const onRequestGet = () => Response.json({ sender: "daystar" });
+export const onRequestGet = () => Response.json({ sender: "daystar", via: "api-mail" });
 
 export async function onRequestPost(context) {
   const { request, env } = context;
